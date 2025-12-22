@@ -1,11 +1,12 @@
 # SNHU-Portfolio
-Portfolio for SNHU projects
+The Gaming Room was a client that wanted a web-based, cross-platform game management application. Their goal was to convert their existing Android game, Draw It or Lose It, into a scalable, cloud-accessible system so multiple teams and players could join, play rounds, and track scores in real time. They needed secure user authentication, unique game/session identifiers, centralized data management, and support for multiple operating environments.
 
-How do I interpret user needs and implement them into a program? How does creating “user stories” help with this?
-Interpreting user needs starts with understand the problem and viewing it from the user's perspective rather than from a developer's perspective. This involves gathering requirements whether that is through interviews, surverys, or something like that. Then, you can identify what the user wants from the system and why, which can be translated into functional and nonfunctional requirements. 
+One thing I did particularly well in the design documentation was clearly identifying the system architecture and using UML diagrams to map components and interactions. Documenting constraints early helped narrow technology choices and ensured that scalability and concurrency needs were addressed before coding.
 
-How do I approach developing programs? What Agile processes do I hope to incorporate into my future development work?
-When developing programs, I want to start thinking the project in smaller pieces that can be completed with sprints. I would like to focus on iterative devlopment rather than trying to get it right on the first try. I want to start with planning and design by identifying the requirements and building out UML diagrams that represent the system. Then, I can start developing one feature at a time and use cconstant feedback to tweak it. I hope to incorporate Scrum sprints, daily standup, and sprint retrospectives.
+Working through a design document forced me to plan before developing code. Defining classes, interfaces, and data flows ahead of time made implementation smoother and reduced rework. The process made dependencies visible and helped me communicate decisions clearly.
 
-What does it mean to be a good team member in software development?
-A good tember always communicates with the rest of the team and takes accountability. The Agile method is centered around collaboration, so there needs to be constant communication so that the team can quickly adapt to any obstacles. A good team member must be reliable and adaptable as well as offering help wherever it is needed. A good team member is also open to feedback and ready to learn.
+If I could revise one part, I would improve the technology comparison and hosting decision section by including more cost and performance analysis. Adding decision matrices and measurable criteria would make the justification more objective and defensible.
+
+To translate user needs into the design, I reviewed functional requirements such as team creation, player uniqueness, shared game state, and session management, and mapped each to system components. It is essential to center user needs because software must solve real problems for actual users—misunderstood requirements lead to frustration, rework, and low adoption.
+
+In approaching the design, I used modular architecture, separation of concerns, and design patterns such as Singleton for enforcing unique game instances. In the future, I would use user stories, risk analysis, and iterative prototyping earlier to validate assumptions, along with architecture diagrams and sequence diagrams to visualize data flow. These strategies provide clarity, reduce complexity, and support scalable design decisions.
